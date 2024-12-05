@@ -5,8 +5,8 @@ Usage:
 * To clear all activites, click the "Clear Local Storage" button and then refresh the page
 
 Angular Components:
-*Header component: Contains the header of the page
-*Homepage component: Contains the header component and activity component
-*Activity component: Contains the form to add new activities and the table listing activities. When the app is initially opened, the activity component receives an array of activities from the activity-service service.
-*Activity-service service: When the app is opened, this service retrieves all stored activities from local storage and sorts them.
+* Header component: Contains the header of the page
+* Homepage component: Contains the header component and activity component
+* Activity component: Contains the form to add new activities and the table listing activities. When the app is initially opened, the activity component receives an array of activities from the activity-service service.
+* Activity-service service: When the app is opened, this service retrieves all stored activities from local storage and sorts them.
 
